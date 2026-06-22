@@ -1,0 +1,241 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #16213a 0%, #0d0f1d 50%, #090b12 100%);
+  color: #e5e9ff;
+  accent-color: #6e7ff1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(110, 127, 241, 0.18), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(52, 211, 153, 0.12), transparent 30%),
+    #06080f;
+}
+
+.levanter-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 36px 0 48px;
+}
+
+.levanter-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.subtitle {
+  margin: 0 0 10px;
+  color: #7c8bff;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 4vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.hero-text {
+  max-width: 680px;
+  margin: 18px 0 0;
+  color: #d5dbff;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.status-card {
+  width: min(380px, 100%);
+  padding: 24px;
+  border: 1px solid rgba(110, 127, 241, 0.2);
+  border-radius: 24px;
+  background: rgba(10, 15, 32, 0.9);
+  box-shadow: 0 20px 70px rgba(4, 7, 17, 0.35);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.status-pill.success {
+  background: rgba(52, 211, 153, 0.16);
+  color: #a7ffd8;
+}
+
+.status-card p {
+  margin: 16px 0 0;
+  color: #adb6ff;
+  line-height: 1.7;
+}
+
+.levanter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.levanter-card {
+  border-radius: 28px;
+  padding: 28px;
+  background: rgba(12, 16, 29, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.28);
+}
+
+.levanter-card header h2 {
+  margin: 0 0 10px;
+  font-size: 1.35rem;
+}
+
+.levanter-card header p {
+  margin: 0;
+  color: #b8c0ff;
+  line-height: 1.75;
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+input[type="text"] {
+  width: 100%;
+  min-height: 60px;
+  padding: 0 18px;
+  border: 1px solid rgba(110, 127, 241, 0.16);
+  border-radius: 18px;
+  background: rgba(8, 12, 23, 0.95);
+  color: #f5f8ff;
+  font-size: 1rem;
+}
+
+input[type="text"]::placeholder {
+  color: rgba(229, 233, 255, 0.45);
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0 22px;
+  min-height: 60px;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #6e7ff1, #84e4c6);
+  color: #07101f;
+}
+
+button.secondary {
+  background: rgba(113, 122, 255, 0.15);
+  color: #e0e8ff;
+  border: 1px solid rgba(113, 122, 255, 0.22);
+}
+
+button.ghost {
+  background: transparent;
+  color: #97a7ff;
+  border: 1px solid rgba(151, 167, 255, 0.18);
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.controls {
+  margin-top: 22px;
+  display: grid;
+  gap: 10px;
+}
+
+.controls label {
+  display: flex;
+  justify-content: space-between;
+  color: #bec9ff;
+  font-size: 0.95rem;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #6e7ff1;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.checklist {
+  margin: 24px 0 0;
+  padding-left: 18px;
+  color: #d0d8ff;
+}
+
+.checklist li {
+  margin-bottom: 14px;
+  line-height: 1.8;
+}
+
+.hint-card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(110, 127, 241, 0.08);
+  color: #c6d1ff;
+}
+
+.info-card {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 820px) {
+  .levanter-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .levanter-shell {
+    padding: 28px 0 36px;
+  }
+
+  .levanter-hero {
+    gap: 18px;
+  }
+
+  .status-card,
+  .levanter-card {
+    padding: 22px;
+  }
+
+  button,
+  input[type="text"] {
+    min-height: 54px;
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "pandemonium-session-generator",
+  "version": "1.0.0",
+  "description": "A Levanter-inspired session ID generator site for Pandemonium-v2 WhatsApp bot pairing.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

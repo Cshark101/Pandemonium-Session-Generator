@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pandemonium-v2 Session ID Generator</title>
+    <link rel="stylesheet" href="assets/css/levanter.css" />
+  </head>
+  <body>
+    <main class="levanter-shell">
+      <section class="levanter-hero">
+        <div>
+          <p class="subtitle">WhatsApp Bot Pairing</p>
+          <h1>Pandemonium-v2 Session ID Generator</h1>
+          <p class="hero-text">
+            Create secure session IDs for your Pandemonium-v2 WhatsApp bot and copy them instantly for pairing.
+          </p>
+        </div>
+        <div class="status-card">
+          <span class="status-pill success">Ready for pairing</span>
+          <p>Generate a session ID, paste it into your bot config, then start Pandemonium-v2.</p>
+        </div>
+      </section>
+
+      <section class="levanter-grid">
+        <article class="levanter-card">
+          <header>
+            <h2>Session ID</h2>
+            <p>Compatible with Pandemonium-v2 pairing workflows.</p>
+          </header>
+
+          <div class="input-group">
+            <input id="sessionId" type="text" readonly placeholder="Generate a new session ID" />
+            <button id="copyButton" class="primary">Copy</button>
+          </div>
+
+          <div class="controls">
+            <label for="lengthRange">Length: <span id="lengthValue">32</span> chars</label>
+            <input id="lengthRange" type="range" min="16" max="64" value="32" />
+          </div>
+
+          <div class="button-row">
+            <button id="generateButton" class="secondary">Generate Session ID</button>
+            <button id="resetButton" class="ghost">Reset</button>
+          </div>
+        </article>
+
+        <article class="levanter-card">
+          <header>
+            <h2>Pairing Instructions</h2>
+            <p>Use the generated ID when configuring Pandemonium-v2.</p>
+          </header>
+
+          <ol class="checklist">
+            <li>Press <strong>Generate Session ID</strong>.</li>
+            <li>Copy the ID to your clipboard.</li>
+            <li>Paste it into your bot's session config or environment variable.</li>
+            <li>Restart Pandemonium-v2 and connect via WhatsApp.</li>
+          </ol>
+
+          <div class="hint-card">
+            <p>
+              Recommended format: <strong>alphanumeric</strong> with <strong>-</strong> and <strong>_</strong> for compatibility.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="levanter-card info-card">
+        <h2>About this Site</h2>
+        <p>
+          This page is built as a lightweight Pandemonium-v2 pairing helper with a Levanter-inspired design.
+          It generates secure, bot-ready session IDs without external dependencies.
+        </p>
+        <p>
+          If your bot expects a specific session ID name, use the generated value exactly as shown.
+        </p>
+      </section>
+    </main>
+
+    <script src="assets/js/session-generator.js"></script>
+  </body>
+</html>
