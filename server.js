@@ -1,9 +1,10 @@
 import { createServer } from 'http';
 import { readFile } from 'fs/promises';
-import { extname, join } from 'path';
+import { extname, join, dirname } from 'path';
+import { fileURLToPath } from 'url';
 
 const port = process.env.PORT || 5500;
-const publicDir = new URL('.', import.meta.url).pathname;
+const publicDir = dirname(fileURLToPath(import.meta.url));
 
 const mimeTypes = {
   '.html': 'text/html; charset=UTF-8',
@@ -19,7 +20,7 @@ const mimeTypes = {
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://localhost:${port}`);
-    let pathname = url.pathname === '/' ? '/index.html' : url.pathname;
+    let pathname = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
     const filePath = join(publicDir, pathname);
     const file = await readFile(filePath);
     const type = mimeTypes[extname(filePath).toLowerCase()] || 'application/octet-stream';
